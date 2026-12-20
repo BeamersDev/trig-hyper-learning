@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>三角函数与双曲函数 · 交互式学习</title>
+    <script>try{if(localStorage.getItem("study-theme")==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(e){}</script>
+    <script>
+      // 兼容旧的 hash 路由（#/chapter/1/2）→ 正常路径（/chapter/1/2）
+      if (location.hash.startsWith('#/')) {
+        history.replaceState(null, '', location.pathname + location.hash.slice(1));
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
